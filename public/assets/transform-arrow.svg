@@ -1,0 +1,18 @@
+<svg viewBox="0 0 572.3843 2080.4196" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="710645eb" x="0" y="0"><g id="Single Course" data-node-id="24:10373" clip-path="url(#clip0_24_10373)"><g id="Vector 2900_3" data-node-id="24:10378" opacity="0.3" filter="url(#filter2_f_24_10373)">
+<path d="M852.1543,170.4733l-493.34,372.326l1159.91,1536.92l319.25,-240.94c53.8,-49.4 122.58,-199.64 -32.72,-405.42c-194.13,-257.23 -723.77,-180.1 -848.38,-373.14c-124.61,-193.05 89.41,-632.52 -104.72,-889.746z" fill="#24B8EC"/>
+</g><g id="Vector 2900_4" data-node-id="24:10379" opacity="0.56" filter="url(#filter3_f_24_10373)">
+<path d="M678.3243,0.7003l-677.624,511.399l1109.214,1469.74l438.5,-330.94c75.66,-65.51 189.86,-245.73 41.35,-442.52c-185.65,-245.99 -848.4,-54.29 -961.96,-243.12c-113.56,-188.83 236.16,-718.57 50.52,-964.559z" fill="url(#paint1_linear_24_10373)"/>
+</g></g><defs><filter id="filter2_f_24_10373" x="300.39430000000004" y="112.05330000000004" width="1658.63" height="2026.08" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="29.2103" result="effect1_foregroundBlur_24_10373"/>
+</filter><filter id="filter3_f_24_10373" x="-57.71969999999999" y="-57.720699999999965" width="1778.22" height="2097.98" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="29.2103" result="effect1_foregroundBlur_24_10373"/>
+</filter><linearGradient id="paint1_linear_24_10373" x1="1005.1643" y1="907.4593000000001" x2="555.3043000000001" y2="1246.9693000000002" gradientUnits="userSpaceOnUse">
+<stop stop-color="#24B8EC"/>
+<stop offset="1" stop-color="#FBF5F1"/>
+</linearGradient><clipPath id="clip0_24_10373">
+<rect width="1424" height="11704" fill="white" x="-851.6157" y="-824.6807"/>
+</clipPath></defs></svg>

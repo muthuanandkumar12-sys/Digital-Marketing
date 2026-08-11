@@ -1,0 +1,26 @@
+<svg viewBox="0 0 1424 538" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0" y="0"><defs><filter id="filter67_f_24_10373" x="-460.421" y="-58.420519999999996" width="3090.84" height="713.841" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="29.2103" result="effect1_foregroundBlur_24_10373"/>
+</filter><filter id="filter68_f_24_10373" x="-476.421" y="162.579" width="2960.84" height="936.841" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="29.2103" result="effect1_foregroundBlur_24_10373"/>
+</filter><filter id="filter69_f_24_10373" x="136.44" y="275.762" width="1444.05" height="1114.21" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="155.892" result="effect1_foregroundBlur_24_10373"/>
+</filter><linearGradient id="paint2_linear_24_10373" x1="1004" y1="496.62300000000005" x2="1004" y2="1041" gradientUnits="userSpaceOnUse">
+<stop stop-color="#24B8EC"/>
+<stop offset="1" stop-color="#FBF5F1"/>
+</linearGradient></defs><g id="Group 1430105149_2">
+<g id="Vector 2900_6" opacity="0.3" filter="url(#filter67_f_24_10373)">
+<path d="M-402,0v597h2974v-386.331c-10.84,-70.223 -132.07,-210.669 -530.27,-210.669c-497.75,0 -895.45,453.22 -1249.378,436.966c-353.928,-16.253 -696.601,-436.966 -1194.352,-436.966z" fill="#24B8EC"/>
+</g>
+<g id="Vector 2900_7" opacity="0.56" filter="url(#filter68_f_24_10373)">
+<path d="M-418,221v820h2844v-530.639c-10.36,-96.453 -126.29,-289.361 -507.09,-289.361c-475.99,0 -856.31,622.513 -1194.765,600.188c-338.458,-22.324 -666.1517,-600.188 -1142.145,-600.188z" fill="url(#paint2_linear_24_10373)"/>
+</g>
+<g id="Ellipse 5758_2" filter="url(#filter69_f_24_10373)">
+<ellipse cx="858.465" cy="832.869" rx="410.241" ry="245.324" fill="#24B8EC"/>
+</g>
+</g></svg>

@@ -1,0 +1,7 @@
+<svg viewBox="0 0 200.0405 74.5492" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0" y="0"><defs><filter id="filter5_f_24_10765" x="-38.30680000000007" y="-20.7192" width="274.492" height="276.55" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="27.0325" result="effect1_foregroundBlur_24_10765"/>
+</filter></defs><g id="Ellipse 5761" filter="url(#filter5_f_24_10765)">
+<ellipse cx="98.93919999999991" cy="117.55579999999998" rx="85.5432" ry="81.7995" transform="rotate(52.9581, 98.93919999999991, 117.55579999999998)" fill="currentColor"/>
+</g></svg>

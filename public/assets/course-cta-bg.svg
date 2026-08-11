@@ -1,0 +1,35 @@
+<svg viewBox="0 0 1424 418" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="48b0da0b" x="0" y="0"><g id="Ve" data-node-id="24:12264"><g clip-path="url(#clip0_24_12264)"><g id="Gradient/Aurora" data-node-id="24:12762" clip-path="url(#clip1_24_12264)"><g id="Ellipse 1" data-node-id="24:12763" filter="url(#filter5_f_24_12264)">
+<circle cx="318.569" cy="-80.59000000000015" r="450.908" fill="#03045E"/>
+</g><g id="Ellipse 2" data-node-id="24:12764" filter="url(#filter6_f_24_12264)">
+<circle cx="230.563" cy="524.5799999999999" r="375.757" fill="#90E0EF"/>
+</g><g id="Ellipse 3" data-node-id="24:12765" filter="url(#filter7_f_24_12264)">
+<circle cx="1157.59" cy="-110.75" r="461.291" fill="#00B4D8"/>
+</g><g id="Ellipse 4" data-node-id="24:12766" filter="url(#filter8_f_24_12264)">
+<circle cx="744.757" cy="345.5999999999999" r="426.187" fill="#0077B6"/>
+</g><g id="Ellipse 5" data-node-id="24:12767" filter="url(#filter9_f_24_12264)">
+<circle cx="1192.7" cy="603.6799999999998" r="426.187" fill="#CAF0F8"/>
+</g></g></g></g><defs><filter id="filter5_f_24_12264" x="-567.426" y="-966.5799999999999" width="1771.99" height="1771.99" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="217.543" result="effect1_foregroundBlur_24_12264"/>
+</filter><filter id="filter6_f_24_12264" x="-580.28" y="-286.27" width="1621.69" height="1621.69" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="217.543" result="effect1_foregroundBlur_24_12264"/>
+</filter><filter id="filter7_f_24_12264" x="261.217" y="-1007.1300000000001" width="1792.76" height="1792.76" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="217.543" result="effect1_foregroundBlur_24_12264"/>
+</filter><filter id="filter8_f_24_12264" x="-116.517" y="-515.6799999999998" width="1722.55" height="1722.55" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="217.543" result="effect1_foregroundBlur_24_12264"/>
+</filter><filter id="filter9_f_24_12264" x="331.424" y="-257.59000000000015" width="1722.55" height="1722.55" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="217.543" result="effect1_foregroundBlur_24_12264"/>
+</filter><clipPath id="clip0_24_12264">
+<rect width="1424" height="3683" rx="43" fill="white" x="0" y="-3111"/>
+</clipPath><clipPath id="clip1_24_12264">
+<rect width="1424" height="418" fill="white" transform="translate(0, 0)"/>
+</clipPath></defs></svg>

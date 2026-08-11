@@ -1,0 +1,23 @@
+<svg viewBox="0 0 1423.9553 1436" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0" y="0"><defs><filter id="filter110_f_24_10373" x="768.535" y="-735.25" width="713.841" height="2563.4" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="29.2103" result="effect1_foregroundBlur_24_10373"/>
+</filter><filter id="filter111_f_24_10373" x="16.3401" y="259.07000000000016" width="1444.05" height="1114.21" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="155.892" result="effect1_foregroundBlur_24_10373"/>
+</filter><filter id="filter112_f_24_10373" x="-952.003" y="32.57999999999993" width="1444.05" height="1114.21" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="155.892" result="effect1_foregroundBlur_24_10373"/>
+</filter></defs><g id="Group 1430105149_4">
+<g id="Vector 2900_10" opacity="0.09" filter="url(#filter110_f_24_10373)">
+<path d="M826.955,-676.83h597.005v2446.56h-386.34c-70.219,-8.92 -210.665,-108.65 -210.665,-436.23c0,-409.47 453.225,-736.64 436.965,-1027.8c-16.25,-291.16 -436.965,-573.06 -436.965,-982.53z" fill="currentColor"/>
+</g>
+<g id="Ellipse 5758_4" opacity="0.69" filter="url(#filter111_f_24_10373)">
+<ellipse cx="738.364" cy="816.1799999999998" rx="410.241" ry="245.324" transform="rotate(-180, 738.364, 816.1799999999998)" fill="currentColor"/>
+</g>
+<g id="Ellipse 5759_11" opacity="0.69" filter="url(#filter112_f_24_10373)">
+<ellipse cx="-229.979" cy="589.69" rx="410.241" ry="245.324" transform="rotate(-180, -229.979, 589.69)" fill="currentColor"/>
+</g>
+</g></svg>

@@ -1,0 +1,23 @@
+<svg viewBox="0.0000 0.0000 1424.0000 953.0000" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0" y="0"><defs><filter id="filter0_f_24_12180" x="768.873" y="-1450.33" width="713.844" height="4305.8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="29.2103" result="effect1_foregroundBlur_24_12180"/>
+</filter><filter id="filter1_f_24_12180" x="-643.641" y="-899.963" width="1114.21" height="1634.65" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="155.892" result="effect1_foregroundBlur_24_12180"/>
+</filter><filter id="filter2_f_24_12180" x="-672.619" y="754.045" width="1114.21" height="1444.05" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="155.892" result="effect1_foregroundBlur_24_12180"/>
+</filter></defs><g id="Group 1430105149">
+<g id="Vector 2900" opacity="0.15" filter="url(#filter0_f_24_12180)">
+<path d="M827.294 -1391.91L1424.29 -1391.91L1424.3 2797.05L1098.08 2604.24C1034.38 2520.62 827.294 2335.6 827.294 1813.32C827.294 1160.46 1280.51 638.832 1264.26 174.616C1248.01 -289.601 827.294 -739.054 827.294 -1391.91Z" fill="currentColor"/>
+</g>
+<g id="Ellipse 5758" opacity="0.57" filter="url(#filter1_f_24_12180)">
+<ellipse cx="-86.5334" cy="-82.6387" rx="505.541" ry="245.324" transform="rotate(90 -86.5334 -82.6387)" fill="currentColor"/>
+</g>
+<g id="Ellipse 5759" opacity="0.58" filter="url(#filter2_f_24_12180)">
+<ellipse cx="-115.511" cy="1476.07" rx="410.241" ry="245.324" transform="rotate(90 -115.511 1476.07)" fill="currentColor"/>
+</g>
+</g></svg>

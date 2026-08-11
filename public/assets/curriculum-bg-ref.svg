@@ -1,0 +1,23 @@
+<svg viewBox="0.0000 0.0000 1423.9553 1436.0000" fill="none" xmlns="http://www.w3.org/2000/svg" x="0" y="0"><defs><filter id="filter0_f_24_10707" x="768.535" y="-735.255" width="713.841" height="2563.4" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="29.2103" result="effect1_foregroundBlur_24_10707"/>
+</filter><filter id="filter1_f_24_10707" x="16.3401" y="259.071" width="1444.05" height="1114.21" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="155.892" result="effect1_foregroundBlur_24_10707"/>
+</filter><filter id="filter2_f_24_10707" x="-952.003" y="32.5804" width="1444.05" height="1114.21" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="155.892" result="effect1_foregroundBlur_24_10707"/>
+</filter></defs><g id="Group 1430105149">
+<g id="Vector 2900" opacity="0.09" filter="url(#filter0_f_24_10707)">
+<path d="M826.955 -676.834L1423.96 -676.834L1423.96 1769.73L1037.62 1769.73C967.401 1760.81 826.955 1661.08 826.955 1333.5C826.955 924.029 1280.18 596.86 1263.92 305.701C1247.67 14.5411 826.955 -267.359 826.955 -676.834Z" fill="currentColor"/>
+</g>
+<g id="Ellipse 5758" opacity="0.69" filter="url(#filter1_f_24_10707)">
+<ellipse cx="738.364" cy="816.179" rx="410.241" ry="245.324" transform="rotate(-180 738.364 816.179)" fill="currentColor"/>
+</g>
+<g id="Ellipse 5759" opacity="0.69" filter="url(#filter2_f_24_10707)">
+<ellipse cx="-229.979" cy="589.688" rx="410.241" ry="245.324" transform="rotate(-180 -229.979 589.688)" fill="currentColor"/>
+</g>
+</g></svg>

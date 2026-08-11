@@ -1,0 +1,19 @@
+<svg viewBox="0 0 770 183.685" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="4aaf1003" x="0" y="0"><g id="Single Course" data-node-id="24:10373" clip-path="url(#clip0_24_10373)"><g id="Ve_6" data-node-id="24:12204"><g clip-path="url(#clip39_24_10373)"><g id="Group_85" data-node-id="24:12241"><g clip-path="url(#clip40_24_10373)"><g id="Ellipse 11" data-node-id="24:12242" filter="url(#filter133_f_24_10373)">
+<ellipse cx="197.921" cy="480.1150000000007" rx="370.501" ry="334.017" transform="rotate(90, 197.921, 480.1150000000007)" fill="#35EC24"/>
+</g><g id="Ellipse 12" data-node-id="24:12243" filter="url(#filter134_f_24_10373)">
+<ellipse cx="667.778" cy="201.27500000000055" rx="200.775" ry="218.232" transform="rotate(90, 667.778, 201.27500000000055)" fill="#14A32E" fill-opacity="0.33"/>
+</g></g></g></g></g></g><defs><filter id="filter133_f_24_10373" x="-285.3716" y="-39.654999999999745" width="966.585" height="1039.55" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="74.6377" result="effect1_foregroundBlur_24_10373"/>
+</filter><filter id="filter134_f_24_10373" x="359.981" y="-89.0649999999996" width="615.595" height="580.681" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="44.7826" result="effect1_foregroundBlur_24_10373"/>
+</filter><clipPath id="clip0_24_10373">
+<rect width="1424" height="11704" fill="white" x="-311" y="-6684.315"/>
+</clipPath><clipPath id="clip39_24_10373">
+<rect x="-300" y="-1167.3149999999996" width="1401" height="1718" rx="43" fill="white"/>
+</clipPath><clipPath id="clip40_24_10373">
+<rect x="770" y="-134.3149999999996" width="318" height="770" rx="27.4944" transform="rotate(90, 770, -134.3149999999996)" fill="white"/>
+</clipPath></defs></svg>
